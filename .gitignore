@@ -1,0 +1,17 @@
+_deprecated
+.env
+__pycache__
+*.log
+logs/webhook_debug.json
+/logs
+/exports
+/temp
+diag_output_final.txt
+diag_output_v2.txt
+diag_output_v3.txt
+diag_output_v4.txt
+diag_output.txt
+force_output.txt
+core.txt
+*_output.txt
+*.dump.txt
